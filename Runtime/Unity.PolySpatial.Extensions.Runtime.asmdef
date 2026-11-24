@@ -7,7 +7,10 @@
     "Unity.InputSystem",
     "Unity.RenderPipelines.Universal.Runtime",
     "Unity.RenderPipelines.Core.Runtime",
-    "Unity.PolySpatial.Analytics.Editor"
+    "Unity.PolySpatial.Analytics.Editor",
+    "Unity.PolySpatial.Serialization.SourceGeneration",
+    "Unity.PolySpatial.Serialization",
+    "Unity.Collections"
   ],
   "includePlatforms": [],
   "excludePlatforms": [],
@@ -20,6 +23,11 @@
       "name": "com.unity.render-pipelines.core",
       "expression": "17",
       "define": "HAS_SRP_17_OR_NEWER"
+    },
+    {
+      "name": "com.unity.polyspatial.serialization",
+      "expression": "1",
+      "define": "HAS_POLYSPATIAL_SERIALIZATION"
     }
   ],
   "noEngineReferences": false

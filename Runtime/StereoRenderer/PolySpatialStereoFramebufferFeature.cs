@@ -19,7 +19,7 @@ namespace Unity.PolySpatial.Extensions
         [Tooltip("GBuffer resolution will be divided by this value resulting in a re-projection mesh with fewer vertices. " +
                  "This can be better for performance but could also produce better results by not having sharp edges in the re-projection mesh.")]
         [SerializeField]
-        int m_GBufferPixelToVertexRatio = 10;
+        internal int m_GBufferPixelToVertexRatio = 10;
 
         PolySpatialStereoFramebufferPass m_BlitPass;
         PolySpatialStereoFramebufferCamera m_PendingStereoFramebufferCamera;
