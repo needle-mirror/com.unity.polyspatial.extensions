@@ -7,6 +7,11 @@ All notable changes to this package will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [4.0.1] - 2026-12-10
+
+### Fixed
+- Restricted the `PolySpatialStereoFramebufferCamera_Shaders` runtime test to the Editor. Standalone players only include shaders that something in the build references, so `Shader.Find` returned null for the stereo framebuffer shader graphs in player test runs.
+
 ## [4.0.0] - 2026-12-09
 
 ### Changed

@@ -17,6 +17,8 @@ namespace Unity.PolySpatial.Extensions.RuntimeTests
         [TestCase("Shader Graphs/DepthReprojection")]
         [TestCase("Shader Graphs/FlatStereoscropicStatic")]
         [Test]
+        // Players only include shaders that something in the build references
+        [UnityPlatform(RuntimePlatform.WindowsEditor, RuntimePlatform.OSXEditor, RuntimePlatform.LinuxEditor)]
         public void PolySpatialStereoFramebufferCamera_Shaders(string shaderName)
         {
             var shader = Shader.Find(shaderName);
